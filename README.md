@@ -12,11 +12,15 @@ This extension integrates [Bastio AI Security Gateway](https://bastio.com) with 
 
 ## Installation & Setup
 
-1. **Clone/Download the Extension**
-   Place this directory inside your Pi extensions folder (typically `~/.pi/agent/extensions/bastio-proxy`).
+1. **Install the Extension via Pi**
+   Run the following command in your terminal to install the extension directly from GitHub:
+   ```bash
+   pi install git:github.com/bastio-ai/pi-extension
+   ```
 
 2. **Configure Credentials**
-   Create a `.env` file in the same directory as `index.ts` with your Bastio credentials:
+   Pi installs git packages to `~/.pi/agent/git/github.com/bastio-ai/pi-extension/`. 
+   Navigate to that directory and create a `.env` file with your Bastio credentials:
 
    ```bash
    BASTIO_API_KEY=bastio_sk_...
@@ -24,6 +28,8 @@ This extension integrates [Bastio AI Security Gateway](https://bastio.com) with 
    ```
    
    *You can find your Proxy ID and create an API Key in the [Bastio Dashboard](https://bastio.com/dashboard/proxies).*
+
+   *(Alternatively, you can just set these as environment variables in your shell profile like `~/.zshrc` or `~/.bashrc`)*
 
 3. **Restart Pi**
    Restart your Pi session to load the extension. You should see a notification that the Bastio gateway is connected:

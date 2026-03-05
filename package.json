@@ -1,0 +1,19 @@
+{
+  "name": "@bastio-ai/pi-extension",
+  "version": "1.0.0",
+  "description": "Bastio AI Security Gateway extension for the Pi coding agent",
+  "type": "module",
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "bastio",
+    "security"
+  ],
+  "author": "Bastio AI Security (Daniel Skov Jacobsen, @dsjacobsen)",
+  "license": "MIT"
+}
